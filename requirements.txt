@@ -1,0 +1,9 @@
+jupyter
+matplotlib
+nltk
+numpy
+pandas
+scikit-learn
+sentencepiece
+torch
+transformers
